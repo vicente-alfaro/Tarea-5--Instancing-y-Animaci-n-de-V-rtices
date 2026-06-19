@@ -1,0 +1,8 @@
+{
+  "name": "tarea5-instancing-vat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0"},
+  "dependencies": {"vite":"^5.4.0","three":"0.184.0","@babylonjs/core":"^8.38.0"}
+}
